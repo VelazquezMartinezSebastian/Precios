@@ -6,7 +6,9 @@ public class Precio{
     public static void main(String[] args){
         Scanner ingresar = new Scanner(System.in);
 
-        double descuento = 0.10;
+
+        double porcentajedescuento = 0.10;
+        double total , descuento , totaldescuento;
 
         System.out.print("Ingresa el precio del Producto 1:");
         double precio1 = ingresar.nextDouble();
@@ -22,6 +24,18 @@ public class Precio{
 
         System.out.print("Ingresa el precio del Producto 1:");
         double precio5 = ingresar.nextDouble();
+
+
+        total = precio1 + precio2 + precio3 + precio4 + precio5;
+
+        descuento = total * porcentajedescuento;
+
+        totaldescuento = total - descuento;
+
+        System.out.print("Total $ :" +total);
+        System.out.print("Descuento (10%)" +descuento);
+        System.out.print("Total con Descuento $:" +totaldescuento);
+        
 
         
     
